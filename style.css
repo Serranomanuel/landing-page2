@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav {
+    background: #27ae60;
+    padding: 10px 0;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+nav ul li {
+    margin: 0 15px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav ul li a:hover {
+    text-decoration: underline;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+header, main, footer {
+    padding: 20px;
+    text-align: center;
+    background: white;
+    margin: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+h1 {
+    color: #27ae60;
+}
+li {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+    font-size: 18px;
+    color: #555;
+}
+button {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+button:hover {
+    background: #219150;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+form {
+    display: block;
+    margin: 20px auto;
+    max-width: 400px;
+    text-align: left;
+}
+form label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+form button {
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav ul li {
+        margin: 10px 0;
+        text-align: center;
+    }
+    header, main, footer {
+        padding: 10px;
+        margin: 5px;
+        font-size: 14px;
+        border-radius: 5px;
+        box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    button {
+        width: 100%;
+        padding: 15px;
+        font-size: 18px;
+    }
+    form {
+        width: 90%;
+        max-width: none;
+        margin: 10px auto;
+        text-align: center;
+    }
+    footer {
+        font-size: 14px;
+        padding: 10px;
+        margin: 5px;
+        text-align: center;
+    }
+    nav {
+        padding: 15px 0;
+        background: #27ae60;
+        text-align: center;
+    }
+
+}
+
